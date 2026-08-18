@@ -1,0 +1,29 @@
+{
+  "relational_rows": {
+    "seasons": 8,
+    "episodes": 178,
+    "actors": 173,
+    "characters": 174,
+    "portrayals": 173,
+    "medical_staff": 21,
+    "patients": 95,
+    "participants": 58,
+    "character_seasons": 353
+  },
+  "graph_nodes": {
+    "Actor": 173,
+    "Character": 174,
+    "Condition": 94,
+    "Episode": 178,
+    "Season": 8,
+    "Specialty": 20
+  },
+  "graph_relationships": {
+    "ACTIVE_DURING": 353,
+    "DIAGNOSED_WITH": 95,
+    "HAS_SPECIALTY": 21,
+    "IN_SEASON": 178,
+    "PORTRAYS": 173
+  },
+  "modeling_note": "ACTIVE_DURING is inferred from credited year ranges; no exact actor-to-episode appearance is claimed."
+}
